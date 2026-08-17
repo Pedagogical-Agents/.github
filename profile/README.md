@@ -12,16 +12,9 @@ For programmers, this is trivial as our main entry-level tools, like Microsoft's
 
 ## How?
 
-First, check out an example, like [MiLLy](https://github.com/Pedagogical-Agents/General-Purpose-Agents/blob/main/.github/agents/milly.md).
-Things to note:
-- View the raw file to see the parts and formatting
-- The file has two parts:
-  -  a YAML header with metadata (name, description, LLM model and permitted tools
-  -  a MarkDown body that describes the purpose, goals, behaviors etc.
-- The location is important: `.github/agents/milly.md`
-  - This is where CoPilot expects to find agents
-  - It is visible to anyone who has access to the repo
-  - It can be changed (there are ways around this...I think) 
+- First, check out an example, like [MiLLy](https://github.com/Pedagogical-Agents/milly).
+- Second, try it out yourself!
+- Third, invent your own or try another here.
 
 ## Subject Areas
 
